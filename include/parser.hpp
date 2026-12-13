@@ -79,7 +79,7 @@ struct parser {
                 auto const& cmd = m_cmds.at(m_names[i]);
                 if (!with_description)
                     *os << " ";
-                std::cerr << cmd.shorthand;
+                *os << cmd.shorthand;
                 if (!cmd.is_boolean) *os << " " << m_names[i];
                 if (with_description) {
                     *os << "\n\t" << (cmd.is_required ? "REQUIRED: " : "") << cmd.descr
